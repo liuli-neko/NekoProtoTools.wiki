@@ -33,8 +33,8 @@ If you're a C++ developer who needs to:
 
 Ready to dive in? Here are the first steps:
 
-1.  ➡️ **[Installation](./Getting-Started/Installation.md)**: Learn how to add NekoProtoTools to your project using xmake.
-2.  🚀 **[Tutorial: Basic Serialization](./Getting-Started/Tutorial-Basic-Serialization.md)**: See how easy it is to serialize/deserialize simple C++ data structures.
+1.  ➡️ **[Installation](./installation)**: Learn how to add NekoProtoTools to your project using xmake.
+2.  🚀 **[Tutorial: Basic Serialization](Tutorial-Basic-Serialization.md)**: See how easy it is to serialize/deserialize simple C++ data structures.
 3.  🔧 **[Tutorial: Defining Protocol Messages](./Getting-Started/Tutorial-Defining-Protocol-Messages.md)**: Learn how to define managed protocol messages with reflection support.
 
 ## Explore the Concepts
