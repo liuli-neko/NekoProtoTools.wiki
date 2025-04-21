@@ -1,5 +1,3 @@
-# Installation
-
 NekoProtoTools uses **[xmake](https://xmake.io/)** as its build system and package manager. Integrating it into your own xmake-based project is straightforward.
 
 ## Prerequisites
