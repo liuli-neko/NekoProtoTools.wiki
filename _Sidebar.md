@@ -1,6 +1,5 @@
-*   [Home](./Home)
-
 ### Getting Started
+*   [Home](./Home)
 *   [Installation](./Installation)
 *   [Tutorial: Basic Serialization|Tutorial-Basic-Serialization](./Tutorial-Basic-Serialization)
 *   [Tutorial: Defining Protocols|Tutorial-Defining-Protocol-Messages](./Tutorial-Defining-Protocol-Messages)

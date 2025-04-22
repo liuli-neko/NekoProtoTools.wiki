@@ -1,5 +1,3 @@
-# Welcome to the NekoProtoTools Wiki!
-
 👋 Welcome! This Wiki is your comprehensive guide to **NekoProtoTools**, a C++ library designed to make working with network protocols, data serialization, and RPC easier and more efficient.
 
 ## What is NekoProtoTools?

@@ -146,6 +146,20 @@ The core components of this module reside primarily in the `NekoProto` namespace
 
 #### `ProtoFactory`
 
+*   **Purpose:** The factory for creating protocol objects.
+*   **Key Public Methods:**
+    *   `ProtoFactory(int major = 0, int minor = 0, int patch = 1)`: Constructor, create a factory with specified version.
+    *   `~ProtoFactory()`: Destructor, release all the protocol objects.
+    *   `template <typename T> void regist(const NEKO_STRING_VIEW& name)`: Register a protocol object.
+    *   `void regist(const NEKO_STRING_VIEW& name, std::function<IProto()> creator)`: Register a protocol object with a creator function.
+    *   `static const std::map<NEKO_STRING_VIEW, int>& protoTypeMap()`: Get the protocol type map.
+    *   `template <typename T> static int protoType()`: Get the protocol type.
+    *   `template <typename T> static int specifyProtoType(int type)`: Specify the protocol type.
+    *   `template <typename T> static NEKO_STRING_VIEW protoName()`: Get the protocol name.
+    *   `IProto create(int type) const`: Create a protocol object by type.
+    *   `IProto create(const char* name) const`: Create a protocol object by name.
+    *   `uint32_t version() const`: Get the version of the factory.
+*   **Interaction with User Types:** Users should create protocol objects through these interfaces.
 
 ---
 
