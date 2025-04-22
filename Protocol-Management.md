@@ -1,6 +1,6 @@
 This page provides a detailed reference for the core components within the NekoProtoTools **Protocol** module.
 
-**Tutorial:** [Defining Protocol Messages](./../Getting-Started/Tutorial-Defining-Protocol-Messages)
+**Tutorial:** [Defining Protocol Messages](./Tutorial-Defining-Protocol-Messages)
 
 ## Overview
 
