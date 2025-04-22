@@ -38,7 +38,7 @@ struct NestedData {
 *   List the member variables you want to serialize/deserialize inside the parentheses, separated by commas.
 *   The order you list them in *can* matter, especially for binary formats (it determines the order in the byte stream).
 *   Members *not* listed in `NEKO_SERIALIZER` will be ignored during serialization and deserialization.
-*   For serialization to work, the types of the listed members must be supported by the chosen serializer (see [Supported Types](./../Supported-Types/Overview.md)).
+*   For serialization to work, the types of the listed members must be supported by the chosen serializer (see [Supported Types](./../Supported-Types/Overview)).
 
 ## Using Serializers Directly (Basic Usage)
 
@@ -113,9 +113,9 @@ NekoProtoTools comes with support for common serialization formats:
 
 *   **Header:** `#include <nekoproto/proto/json_serializer.hpp>`
 *   **Format:** JSON (JavaScript Object Notation) - a human-readable text format.
-*   **Backends:** Can use [RapidJSON](https://rapidjson.org/) or [SIMDJson](https://simdjson.org/) (primarily for high-speed input). Select the backend using configuration flags (`enable_rapidjson`, `enable_simdjson`) in your `xmake.lua`. See [Installation](./../Getting-Started/Installation.md).
+*   **Backends:** Can use [RapidJSON](https://rapidjson.org/) or [SIMDJson](https://simdjson.org/) (primarily for high-speed input). Select the backend using configuration flags (`enable_rapidjson`, `enable_simdjson`) in your `xmake.lua`. See [Installation](./../Getting-Started/Installation).
 *   **Use Cases:** Web APIs, configuration files, debugging, interoperability.
-*   **Supported Types:** See [JSON Type Support](./../Supported-Types/JSON-Type-Support.md).
+*   **Supported Types:** See [JSON Type Support](./../Supported-Types/JSON-Type-Support).
 
 ### 2. `BinarySerializer`
 
@@ -123,20 +123,20 @@ NekoProtoTools comes with support for common serialization formats:
 *   **Format:** A custom, compact binary format. Not generally human-readable.
 *   **Byte Order:** Uses Network Byte Order (Big Endian) for multi-byte numeric types, ensuring consistency across different machine architectures.
 *   **Use Cases:** Network protocols where bandwidth or performance is critical, saving data compactly.
-*   **Supported Types:** See [Binary Type Support](./../Supported-Types/Binary-Type-Support.md).
+*   **Supported Types:** See [Binary Type Support](./../Supported-Types/Binary-Type-Support).
 
 ### 3. `XmlSerializer`
 
 *   **Header:** `#include <nekoproto/proto/xml_serializer.hpp>`
 *   **Format:** XML (Extensible Markup Language).
-*   **Backend:** Uses [RapidXML](https://github.com/dwd/rapidxml). Enable with the `enable_xml` flag. See [Installation](./../Getting-Started/Installation.md).
+*   **Backend:** Uses [RapidXML](https://github.com/dwd/rapidxml). Enable with the `enable_xml` flag. See [Installation](./../Getting-Started/Installation).
 *   **Current Limitation:** Currently **only supports deserialization** (reading XML data into C++ objects). Serialization *to* XML is not implemented yet.
 *   **Use Cases:** Interacting with systems that use XML, parsing configuration files.
-*   **Supported Types:** Similar to Binary Serializer. See [XML Type Support](./../Supported-Types/XML-Type-Support.md).
+*   **Supported Types:** Similar to Binary Serializer. See [XML Type Support](./../Supported-Types/XML-Type-Support).
 
 ## Serialization with Protocol Management (`IProto`)
 
-When you define your types as full-fledged protocols using `NEKO_DECLARE_PROTOCOL` (see [Protocol Management](./../Core-Concepts/Protocol-Management.md)), you associate a *default* serializer with that protocol type.
+When you define your types as full-fledged protocols using `NEKO_DECLARE_PROTOCOL` (see [Protocol Management](./../Core-Concepts/Protocol-Management)), you associate a *default* serializer with that protocol type.
 
 ```cpp
 #include <nekoproto/proto/proto_base.hpp>
@@ -184,7 +184,7 @@ In this case, `toData()` and `fromData()` automatically use the `JsonSerializer`
 
 ## Next Steps
 
-*   See the full list of types supported by each serializer: **[Supported Types & Formats](./../Supported-Types/Overview.md)**
-*   Learn more details about `serializers`: **[Serializers Interface (`Serializers`)](./../Core-Concepts/Serializers-Interface.md)**
-*   Learn how to manage different protocol types: **[Protocol Management (`IProto` & `ProtoFactory`)](./../Core-Concepts/Protocol-Management.md)**
-*   Interested in supporting a new format? **[Implementing a Custom Serializer](./../Advanced-Topics/Implementing-Custom-Serializer.md)**
+*   See the full list of types supported by each serializer: **[Supported Types & Formats](./../Supported-Types/Overview)**
+*   Learn more details about `serializers`: **[Serializers Interface (`Serializers`)](./../Core-Concepts/Serializers-Interface)**
+*   Learn how to manage different protocol types: **[Protocol Management (`IProto` & `ProtoFactory`)](./../Core-Concepts/Protocol-Management)**
+*   Interested in supporting a new format? **[Implementing a Custom Serializer](./../Advanced-Topics/Implementing-Custom-Serializer)**

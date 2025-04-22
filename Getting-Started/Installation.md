@@ -101,5 +101,5 @@ Xmake will place the compiled NekoProtoTools library and headers in its cache or
 
 With NekoProtoTools added to your project, you're ready to start using it! Head over to the tutorials:
 
-1.  🚀 **[Tutorial: Basic Serialization](./Tutorial-Basic-Serialization.md)**
-2.  🔧 **[Tutorial: Defining Protocol Messages](./Tutorial-Defining-Protocol-Messages.md)**
+1.  🚀 **[Tutorial: Basic Serialization](./Tutorial-Basic-Serialization)**
+2.  🔧 **[Tutorial: Defining Protocol Messages](./Tutorial-Defining-Protocol-Messages)**

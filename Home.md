@@ -33,24 +33,24 @@ If you're a C++ developer who needs to:
 
 Ready to dive in? Here are the first steps:
 
-1.  ➡️ **[Installation](./Getting-Started/Installation.md)**: Learn how to add NekoProtoTools to your project using xmake.
-2.  🚀 **[Tutorial: Basic Serialization](./Getting-Started/Tutorial-Basic-Serialization.md)**: See how easy it is to serialize/deserialize simple C++ data structures.
-3.  🔧 **[Tutorial: Defining Protocol Messages](./Getting-Started/Tutorial-Defining-Protocol-Messages.md)**: Learn how to define managed protocol messages with reflection support.
-4.  🌐 **[Tutorial: Communication Using Protocol Messages](./Getting-Started/Tutorial-Implementing-Communication.md)**: Understand how to use the communication layer to send and receive protocol messages.
-5.  🛠️ **[Tutorial: Implementing JSON-RPC Client/Server](./Getting-Started/Tutorial-Implementing-JSON-RPC.md)**: Learn how to implement JSON-RPC services using NekoProtoTools.
+1.  ➡️ **[Installation](./Getting-Started/Installation)**: Learn how to add NekoProtoTools to your project using xmake.
+2.  🚀 **[Tutorial: Basic Serialization](./Getting-Started/Tutorial-Basic-Serialization)**: See how easy it is to serialize/deserialize simple C++ data structures.
+3.  🔧 **[Tutorial: Defining Protocol Messages](./Getting-Started/Tutorial-Defining-Protocol-Messages)**: Learn how to define managed protocol messages with reflection support.
+4.  🌐 **[Tutorial: Communication Using Protocol Messages](./Getting-Started/Tutorial-Implementing-Communication)**: Understand how to use the communication layer to send and receive protocol messages.
+5.  🛠️ **[Tutorial: Implementing JSON-RPC Client/Server](./Getting-Started/Tutorial-Implementing-JSON-RPC)**: Learn how to implement JSON-RPC services using NekoProtoTools.
 
 ## Explore the Concepts
 
 Understand the building blocks of NekoProtoTools:
 
-*   📖 **[Core Concepts](./Core-Concepts/Overview.md)**: Learn about Serializers, Protocol Management, the Communication Layer, and JSON-RPC.
-*   📋 **[Supported Types & Formats](./Supported-Types/Overview.md)**: See the full list of C++ types supported by the built-in serializers.
-*   🛠️ **[Advanced Topics](./Advanced-Topics/Implementing-Custom-Serializer.md)**: Go deeper with custom serializers, performance tips, and more.
+*   📖 **[Core Concepts](./Core-Concepts/Overview)**: Learn about Serializers, Protocol Management, the Communication Layer, and JSON-RPC.
+*   📋 **[Supported Types & Formats](./Supported-Types/Overview)**: See the full list of C++ types supported by the built-in serializers.
+*   🛠️ **[Advanced Topics](./Advanced-Topics/Implementing-Custom-Serializer)**: Go deeper with custom serializers, performance tips, and more.
 
 ## Need Help or Want to Contribute?
 
 *   ❓ **Found an issue or have a question?** Please [open an issue](https://github.com/liuli-neko/NekoProtoTools/issues) on GitHub.
-*   🤝 **Want to contribute?** Check out the [Contributing Guidelines](./Contributing/How-to-Contribute.md). We welcome your help!
+*   🤝 **Want to contribute?** Check out the [Contributing Guidelines](./Contributing/How-to-Contribute). We welcome your help!
 
 ## License
 

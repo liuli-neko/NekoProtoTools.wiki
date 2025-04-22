@@ -6,22 +6,22 @@ NekoProtoTools is designed around serialize core components that work together t
 
 Here are the main concepts you'll encounter when working with NekoProtoTools:
 
-1.  **[Serializers](./Serializers-Interface.md)**:
+1.  **[Serializers](./Serializers-Interface)**:
     *   **What:** Components responsible for converting your C++ objects (structs/classes) into a byte stream (like JSON, Binary) and back again.
     *   **How:** You mark members for serialization using the `NEKO_SERIALIZER` macro. The library provides built-in serializers (`JsonSerializer`, `BinarySerializer`, `XmlSerializer`) and allows you to implement custom ones.
     *   **Why:** Essential for storing data, sending it over the network, or interoperating with other systems.
 
-2.  **[Protocol Management (`IProto` & `ProtoFactory`)](./Protocol-Management.md)**:
+2.  **[Protocol Management (`IProto` & `ProtoFactory`)](./Protocol-Management)**:
     *   **What:** A system for managing different message types, providing polymorphism, and enabling creation by name or ID.
     *   **How:** You declare your data structures as "protocols" using `NEKO_DECLARE_PROTOCOL`, associating a default serializer. You interact with them through the `IProto` interface and create instances using the `ProtoFactory`.
     *   **Why:** Crucial for applications handling various message types dynamically, like network servers or clients processing different kinds of requests/responses.
 
-3.  **[Communication Layer](./Communication-Layer.md)**:
+3.  **[Communication Layer](./Communication-Layer)**:
     *   **What:** An abstraction layer built on top of the [Ilias](https://github.com/BusyStudent/ilias) library for sending and receiving *protocol messages* (those declared with `NEKO_DECLARE_PROTOCOL`) over network streams (TCP/UDP).
     *   **How:** Classes like `ProtoStreamClient` wrap underlying Ilias network objects (e.g., `TcpClient`) and automatically handle message framing, serialization using the protocol's default serializer, and deserialization using the `ProtoFactory`.
     *   **Why:** Simplifies network code by hiding the complexities of message delineation and serialization/deserialization over a raw byte stream.
 
-4.  **[JSON-RPC 2.0](./JSON-RPC-2.0.md)**:
+4.  **[JSON-RPC 2.0](./JSON-RPC-2.0)**:
     *   **What:** A lightweight Remote Procedure Call implementation based on the JSON-RPC 2.0 specification.
     *   **How:** Define RPC services using `struct`s containing `RpcMethod` declarations. Use `JsonRpcServer` to host services and `JsonRpcClient` to call remote methods type-safely. It uses the [Ilias](https://github.com/BusyStudent/ilias) library for network communication.
     *   **Why:** Provides a structured way to build client-server applications where the client can invoke functions on the server as if they were local.

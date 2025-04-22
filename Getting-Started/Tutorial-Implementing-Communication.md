@@ -1,6 +1,6 @@
 This tutorial demonstrates how to use NekoProtoTools' **communication layer** to easily send and receive your custom protocol messages over a network connection (specifically TCP in this example).
 
-The communication layer builds upon the protocol messages you defined using `NEKO_DECLARE_PROTOCOL` (see [Tutorial: Defining Protocol Messages](./../Getting-Started/Tutorial-Defining-Protocol-Messages.md)) and handles the low-level details of:
+The communication layer builds upon the protocol messages you defined using `NEKO_DECLARE_PROTOCOL` (see [Tutorial: Defining Protocol Messages](./../Getting-Started/Tutorial-Defining-Protocol-Messages)) and handles the low-level details of:
 
 1.  **Framing:** Automatically adding message type information and length headers to the data stream.
 2.  **Serialization:** Converting your `IProto` objects into bytes using their default serializer before sending.

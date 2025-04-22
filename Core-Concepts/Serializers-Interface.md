@@ -1,6 +1,6 @@
 This page provides a detailed reference for the core components within the NekoProtoTools **Serilizers** module.
 
-**Tutorial:** [Serialization Base](./../Getting-Started/Tutorial-Basic-Serialization.md)
+**Tutorial:** [Serialization Base](./../Getting-Started/Tutorial-Basic-Serialization)
 
 ## Overview
 

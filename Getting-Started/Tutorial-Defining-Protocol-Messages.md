@@ -1,4 +1,4 @@
-In the [Basic Serialization Tutorial](./../Tutorial-Basic-Serialization.md), you learned how to serialize and deserialize simple C++ objects using `NEKO_SERIALIZER` and direct `InputSerializer`/`OutputSerializer` instances.
+In the [Basic Serialization Tutorial](./../Tutorial-Basic-Serialization), you learned how to serialize and deserialize simple C++ objects using `NEKO_SERIALIZER` and direct `InputSerializer`/`OutputSerializer` instances.
 
 This tutorial introduces the concept of **Protocol Messages** in NekoProtoTools. By declaring your data structures as "protocols," you unlock several benefits:
 
@@ -14,8 +14,8 @@ This is particularly useful for network communication where you might send and r
 Make sure you understand:
 
 1.  Basic C++ structs/classes.
-2.  How to use `NEKO_SERIALIZER` (covered in the basic tutorial and [Serializers Interface](./../Core-Concepts/Serializers-Interface.md)).
-3.  You have NekoProtoTools installed and configured in your project (see [Installation](./../Getting-Started/Installation.md)).
+2.  How to use `NEKO_SERIALIZER` (covered in the basic tutorial and [Serializers Interface](./../Core-Concepts/Serializers-Interface)).
+3.  You have NekoProtoTools installed and configured in your project (see [Installation](./../Getting-Started/Installation)).
 
 You'll need these includes for the examples:
 
@@ -321,6 +321,6 @@ This approach provides a more robust and flexible way to handle complex data exc
 
 ## Next Steps
 
-*   Dive deeper into the factory: **[Protocol Management (`IProto` & `ProtoFactory`)](./../Core-Concepts/Protocol-Management.md)**
-*   See how to send/receive these protocols over the network: **[Communication Layer](./../Core-Concepts/Communication-Layer.md)**
-*   Explore all supported data types: **[Supported Types & Formats](./../Supported-Types/Overview.md)**
+*   Dive deeper into the factory: **[Protocol Management (`IProto` & `ProtoFactory`)](./../Core-Concepts/Protocol-Management)**
+*   See how to send/receive these protocols over the network: **[Communication Layer](./../Core-Concepts/Communication-Layer)**
+*   Explore all supported data types: **[Supported Types & Formats](./../Supported-Types/Overview)**
